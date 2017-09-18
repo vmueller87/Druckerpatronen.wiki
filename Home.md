@@ -7,4 +7,4 @@ oder `char strArr[] = "Klingeling" 	// Zeichen schreibbar`
 
 - kopieren mit `strcpy(str1, str2)`
 
-[1] Cpp Buch
+[1]: Cpp Buch
